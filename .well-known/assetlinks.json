@@ -1,1 +1,14 @@
-
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.ludo_khaki_rho.twa",
+      "sha256_cert_fingerprints": [
+        "FF:F9:4F:44:B2:9C:85:F7:E2:35:F2:3B:0A:67:CD:33:04:8E:AF:36:A0:2C:B1:16:D8:ED:D4:F5:EA:6A:D9:02"
+      ]
+    }
+  }
+]
